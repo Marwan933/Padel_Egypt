@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#0b1220" />
+  <title>Padel Egypt | متجر احترافي لمنتجات البادل</title>
+  <meta name="description" content="Padel Egypt متجر احترافي لبيع منتجات البادل في مصر: مضارب، كرات، شنط، أحذية، بروتيكتور، إكسسوارات. توصيل سريع ودفع آمن." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { cairo: ['Cairo', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+          colors: {
+            ink: '#0b1220',
+            panel: 'rgba(255,255,255,0.06)',
+            stroke: 'rgba(255,255,255,0.12)',
+            brand: {
+              50: '#e7fff8',
+              100:'#c8ffef',
+              200:'#9affdf',
+              300:'#55ffd0',
+              400:'#20f7bd',
+              500:'#00d6a1',
+              600:'#00ad84',
+              700:'#00886a',
+              800:'#046b55',
+              900:'#055647'
+            }
+          },
+          boxShadow: {
+            glow: '0 0 0 1px rgba(255,255,255,0.08), 0 18px 60px rgba(0,0,0,0.55)',
+            soft: '0 10px 30px rgba(0,0,0,0.35)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root{
+      --bg0:#070b14;
+      --bg1:#0b1220;
+      --bg2:#0e1830;
+      --accent:#00d6a1;
+      --accent2:#7c3aed;
+      --text:#e8eefc;
+      --muted:rgba(232,238,252,.72);
+      --stroke:rgba(255,255,255,.12);
+      --glass:rgba(255,255,255,.06);
+    }
+    html,body{height:100%;}
+    body{
+      font-family: "Cairo", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(1200px 600px at 80% -10%, rgba(0,214,161,.35), transparent 60%),
+        radial-gradient(900px 500px at 10% 10%, rgba(124,58,237,.25), transparent 55%),
+        radial-gradient(900px 600px at 50% 110%, rgba(0,214,161,.18), transparent 65%),
+        linear-gradient(180deg, var(--bg0), var(--bg1) 35%, var(--bg2));
+      color: var(--text);
+      overflow-x:hidden;
+    }
+    .glass{
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04));
+      border: 1px solid var(--stroke);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:.6rem;
+      padding:.85rem 1.05rem;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      transition: transform .15s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
+      user-select:none;
+    }
+    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.22); box-shadow: 0 18px 50px rgba(0,0,0,.35);}
+    .btn:active{transform: translateY(0px) scale(.99);}
+    .btn-primary{
+      border: 1px solid rgba(0,214,161,.45);
+      background: linear-gradient(135deg, rgba(0,214,161,.95), rgba(0,173,132,.92));
+      color:#03261c;
+      font-weight: 800;
+      box-shadow: 0 18px 60px rgba(0,214,161,.14);
+    }
+    .btn-primary:hover{background: linear-gradient(135deg, rgba(32,247,189,.98), rgba(0,173,132,.95)); border-color: rgba(0,214,161,.65); box-shadow: 0 22px 80px rgba(0,214,161,.18);}
+    .chip{
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      border-radius: 999px;
+      padding: .5rem .8rem;
+      transition: background .2s ease, border-color .2s ease, transform .15s ease;
+      cursor:pointer;
+      white-space:nowrap;
+    }
+    .chip:hover{background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.22); transform: translateY(-1px);}
+    .chip.active{
+      border-color: rgba(0,214,161,.6);
+      background: rgba(0,214,161,.16);
+      color: rgba(232,238,252,.98);
+    }
+    .muted{color: var(--muted);}
+    .grid-auto{
+      display:grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .product-card{
+      border: 1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04));
+      border-radius: 22px;
+      overflow:hidden;
+      transition: transform .18s ease, box-shadow .2s ease, border-color .2s ease;
+      position:relative;
+      min-height: 100%;
+    }
+    .product-card:hover{
+      transform: translateY(-4px);
+      border-color: rgba(255,255,255,.20);
+      box-shadow: 0 26px 90px rgba(0,0,0,.45);
+    }
+    .badge{
+      position:absolute; top:12px; inset-inline-start:12px;
+      background: rgba(0,214,161,.18);
+      border: 1px solid rgba(0,214,161,.32);
+      color: rgba(232,238,252,.96);
+      padding: .35rem .6rem;
+      border-radius: 999px;
+      font-size: .82rem;
+      font-weight: 700;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .img-wrap{
+      height: 170px;
+      background:
+        radial-gradient(400px 220px at 70% 30%, rgba(0,214,161,.22), transparent 55%),
+        radial-gradient(420px 240px at 30% 40%, rgba(124,58,237,.18), transparent 55%),
+        linear-gradient(135deg, rgba(255,255,255,.08), rgba(255,255,255,.02));
+      display:flex; align-items:center; justify-content:center;
+      position:relative;
+    }
+    .img-icon{
+      width: 86px; height: 86px;
+      border-radius: 22px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(8, 13, 25, .45);
+      display:flex; align-items:center; justify-content:center;
+      box-shadow: 0 18px 60px rgba(0,0,0,.35);
+    }
+    .img-icon svg{opacity:.92}
+    .price{
+      font-weight: 900;
+      letter-spacing: .2px;
+    }
+    .strike{
+      text-decoration: line-through;
+      opacity:.65;
+      font-weight:700;
+    }
+    .divider{
+      height:1px; background: rgba(255,255,255,.10);
+    }
+    .drawer{
+      position: fixed;
+      inset: 0;
+      display:none;
+      z-index: 60;
+    }
+    .drawer.open{display:block;}
+    .drawer .overlay{
+      position:absolute; inset:0;
+      background: rgba(0,0,0,.55);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      opacity:0;
+      transition: opacity .2s ease;
+    }
+    .drawer.open .overlay{opacity:1;}
+    .drawer .panel{
+      position:absolute;
+      top:0; bottom:0;
+      inset-inline-end:0;
+      width: min(460px, 92vw);
+      transform: translateX(-12px);
+      translate: 120% 0;
+      transition: translate .26s cubic-bezier(.2,.9,.2,1);
+      border-inline-start:1px solid rgba(255,255,255,.12);
+      background:
+        radial-gradient(600px 420px at 80% 10%, rgba(0,214,161,.16), transparent 60%),
+        radial-gradient(600px 420px at 10% 30%, rgba(124,58,237,.14), transparent 60%),
+        linear-gradient(180deg, rgba(12,18,34,.92), rgba(8,12,22,.92));
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: -20px 0 90px rgba(0,0,0,.55);
+    }
+    .drawer.open .panel{translate: 0 0;}
+    .toast{
+      position: fixed;
+      bottom: 18px;
+      inset-inline-start: 18px;
+      z-index: 80;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      pointer-events:none;
+    }
+    .toast .t{
+      pointer-events:auto;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(14, 20, 38, .86);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 16px;
+      padding: 12px 14px;
+      box-shadow: 0 18px 60px rgba(0,0,0,.45);
+      animation: pop .22s ease;
+      max-width: 360px;
+    }
+    @keyframes pop{
+      from{transform: translateY(8px); opacity:0;}
+      to{transform: translateY(0); opacity:1;}
+    }
+    .skeleton{
+      background: linear-gradient(90deg, rgba(255,255,255,.05), rgba(255,255,255,.10), rgba(255,255,255,.05));
+      background-size: 200% 100%;
+      animation: shimmer 1.2s ease-in-out infinite;
+    }
+    @keyframes shimmer{0%{background-position: 200% 0;}100%{background-position:-200% 0;}}
+    .no-focus:focus{outline:none; box-shadow:none;}
+    .ring-focus:focus{
+      outline:none;
+      box-shadow: 0 0 0 4px rgba(0,214,161,.18);
+      border-color: rgba(0,214,161,.35) !important;
+    }
+    @media (max-width: 768px){
+      .img-wrap{height: 155px;}
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+  <!-- Top Announcement -->
+  <div class="w-full">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-3">
+      <div class="glass rounded-2xl px-4 py-3 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 shadow-soft">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-2.5 w-2.5 rounded-full" style="background: var(--accent); box-shadow: 0 0 0 6px rgba(0,214,161,.12);"></span>
+          <p class="text-sm sm:text-[15px] text-white/90">
+            توصيل سريع داخل مصر • دعم واتساب • الدفع عند الاستلام متاح
+          </p>
+        </div>
+        <div class="flex items-center gap-2 text-sm">
+          <a href="#contact" class="btn py-2 px-3 rounded-xl text-white/90 hover:text-white">
+            تواصل معنا
+          </a>
+          <a href="#products" class="btn btn-primary py-2 px-3 rounded-xl">
+            ابدأ التسوق
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mt-3 glass rounded-2xl shadow-glow">
+        <div class="px-4 sm:px-5 py-4 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <button id="mobileMenuBtn" class="md:hidden btn py-2 px-3 rounded-xl no-focus" aria-label="فتح القائمة">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="opacity-90">
+                <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <span class="text-sm">القائمة</span>
+            </button>
+
+            <a href="#" class="flex items-center gap-3">
+              <div class="h-11 w-11 rounded-2xl flex items-center justify-center"
+                   style="background: radial-gradient(14px 14px at 30% 30%, rgba(255,255,255,.35), transparent 60%),
+                          linear-gradient(135deg, rgba(0,214,161,.95), rgba(124,58,237,.85));
+                          box-shadow: 0 18px 70px rgba(0,214,161,.16);">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M7 7.5c1.8-1.5 4-2.3 6.4-2 3.8.4 6.7 3.8 6.2 7.6-.4 3.3-3.2 5.9-6.6 5.9-2.7 0-5-1.3-6.2-3.3" stroke="rgba(3,38,28,.9)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M7 7.5l-1.2-2.2M7 7.5L4.8 8.7" stroke="rgba(3,38,28,.9)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M10 12h4" stroke="rgba(3,38,28,.9)" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="leading-tight">
+                <div class="text-white font-extrabold tracking-tight text-lg">Padel Egypt</div>
+                <div class="text-xs text-white/65 -mt-0.5">متجر منتجات البادل</div>
+              </div>
+            </a>
+          </div>
+
+          <nav class="hidden md:flex items-center gap-2 text-sm">
+            <a class="btn py-2 px-3 rounded-xl text-white/85 hover:text-white" href="#products">المنتجات</a>
+            <a class="btn py-2 px-3 rounded-xl text-white/85 hover:text-white" href="#why">ليه تختارنا</a>
+            <a class="btn py-2 px-3 rounded-xl text-white/85 hover:text-white" href="#reviews">آراء العملاء</a>
+            <a class="btn py-2 px-3 rounded-xl text-white/85 hover:text-white" href="#faq">الأسئلة الشائعة</a>
+            <a class="btn py-2 px-3 rounded-xl text-white/85 hover:text-white" href="#contact">تواصل</a>
+          </nav>
+
+          <div class="flex items-center gap-2">
+            <div class="hidden sm:flex items-center gap-2">
+              <div class="relative">
+                <input id="searchInput" type="text" placeholder="ابحث عن منتج..."
+                       class="ring-focus w-[260px] lg:w-[320px] px-4 py-2.5 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm"/>
+                <div class="absolute inset-y-0 left-3 flex items-center pointer-events-none opacity-70">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M21 21l-4.3-4.3m1.8-5.1a7.6 7.6 0 1 1-15.2 0 7.6 7.6 0 0 1 15.2 0Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+              <select id="sortSelect" class="ring-focus px-3 py-2.5 rounded-2xl bg-white/5 border border-white/10 text-white text-sm">
+                <option class="bg-[#0b1220]" value="featured" selected>ترتيب: المميز</option>
+                <option class="bg-[#0b1220]" value="price-asc">السعر: الأقل</option>
+                <option class="bg-[#0b1220]" value="price-desc">السعر: الأعلى</option>
+                <option class="bg-[#0b1220]" value="name-asc">الاسم: A-Z</option>
+              </select>
+            </div>
+
+            <button id="openCartBtn" class="btn btn-primary rounded-2xl px-4 py-2.5">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M6 6h15l-1.5 9h-12L6 6Z" stroke="rgba(3,38,28,.9)" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M6 6 5 3H2" stroke="rgba(3,38,28,.9)" stroke-width="2" stroke-linecap="round"/>
+                <path d="M9 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" stroke="rgba(3,38,28,.9)" stroke-width="2"/>
+              </svg>
+              <span class="font-extrabold">السلة</span>
+              <span id="cartCount" class="inline-flex items-center justify-center min-w-7 h-7 px-2 rounded-full text-sm font-extrabold"
+                    style="background: rgba(3,38,28,.12); border:1px solid rgba(3,38,28,.18);">0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="hidden md:hidden px-4 pb-4">
+          <div class="divider mb-4"></div>
+          <div class="grid grid-cols-2 gap-2 text-sm">
+            <a class="btn py-2.5 rounded-xl text-white/90" href="#products" data-close-mobile>المنتجات</a>
+            <a class="btn py-2.5 rounded-xl text-white/90" href="#why" data-close-mobile>ليه تختارنا</a>
+            <a class="btn py-2.5 rounded-xl text-white/90" href="#reviews" data-close-mobile>آراء العملاء</a>
+            <a class="btn py-2.5 rounded-xl text-white/90" href="#faq" data-close-mobile>FAQ</a>
+            <a class="btn py-2.5 rounded-xl text-white/90" href="#contact" data-close-mobile>تواصل</a>
+            <button id="mobileOpenSearch" class="btn py-2.5 rounded-xl text-white/90">بحث/ترتيب</button>
+          </div>
+
+          <div id="mobileSearchPanel" class="hidden mt-3 glass rounded-2xl p-3">
+            <div class="flex flex-col gap-2">
+              <input id="searchInputMobile" type="text" placeholder="ابحث عن منتج..."
+                     class="ring-focus px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm"/>
+              <select id="sortSelectMobile" class="ring-focus px-3 py-3 rounded-2xl bg-white/5 border border-white/10 text-white text-sm">
+                <option class="bg-[#0b1220]" value="featured" selected>ترتيب: المميز</option>
+                <option class="bg-[#0b1220]" value="price-asc">السعر: الأقل</option>
+                <option class="bg-[#0b1220]" value="price-desc">السعر: الأعلى</option>
+                <option class="bg-[#0b1220]" value="name-asc">الاسم: A-Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10">
+    <div class="grid-auto items-stretch">
+      <div class="col-span-12 lg:col-span-7">
+        <div class="glass rounded-3xl p-6 sm:p-9 shadow-glow overflow-hidden relative">
+          <div class="absolute -top-20 -left-20 w-72 h-72 rounded-full" style="background: rgba(0,214,161,.10); filter: blur(30px);"></div>
+          <div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full" style="background: rgba(124,58,237,.10); filter: blur(35px);"></div>
+
+          <div class="relative">
+            <div class="inline-flex items-center gap-2 chip active">
+              <span class="inline-flex w-2 h-2 rounded-full" style="background: var(--accent);"></span>
+              <span class="text-sm font-bold">منتجات أصلية • أسعار منافسة</span>
+            </div>
+
+            <h1 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.2] tracking-tight">
+              Padel Egypt<br/>
+              <span class="text-white/80">كل اللي تحتاجه للبادِل في مكان واحد</span>
+            </h1>
+
+            <p class="mt-4 text-[15px] sm:text-[16px] leading-7 text-white/75 max-w-2xl">
+              مضارب احترافية، كرات، شنط، أحذية، بروتيكتور وإكسسوارات. اختار المنتج، ضيفه للسلة، وكمّل الطلب بسهولة. الطلب بيتم إرساله لك كإيميل جاهز (Mailto) أو واتساب.
+            </p>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <a href="#products" class="btn btn-primary rounded-2xl px-5 py-3">
+                <span>تصفح المنتجات</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M10 17l5-5-5-5" stroke="rgba(3,38,28,.9)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <button id="quickOrderBtn" class="btn rounded-2xl px-5 py-3 text-white/90">
+                طلب سريع (واتساب/إيميل)
+              </button>
+            </div>
+
+            <div class="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="glass rounded-2xl p-3">
+                <div class="text-white font-extrabold text-lg">+200</div>
+                <div class="text-xs text-white/65">منتج متاح</div>
+              </div>
+              <div class="glass rounded-2xl p-3">
+                <div class="text-white font-extrabold text-lg">24/7</div>
+                <div class="text-xs text-white/65">دعم عبر واتساب</div>
+              </div>
+              <div class="glass rounded-2xl p-3">
+                <div class="text-white font-extrabold text-lg">1-3</div>
+                <div class="text-xs text-white/65">أيام توصيل</div>
+              </div>
+              <div class="glass rounded-2xl p-3">
+                <div class="text-white font-extrabold text-lg">100%</div>
+                <div class="text-xs text-white/65">تجربة شراء سهلة</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-span-12 lg:col-span-5">
+        <div class="glass rounded-3xl p-6 sm:p-7 shadow-glow h-full">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <h2 class="text-xl font-extrabold">عروض مختارة</h2>
+              <p class="text-sm text-white/65 mt-1">اختياراتنا للأداء العالي</p>
+            </div>
+            <div class="chip" id="shuffleFeatured">تحديث</div>
+          </div>
+
+          <div id="featuredWrap" class="mt-5 grid gap-3">
+            <!-- JS -->
+          </div>
+
+          <div class="mt-5">
+            <div class="divider mb-4"></div>
+            <div class="flex items-center justify-between gap-3">
+              <div class="text-sm text-white/75">
+                محتاج مساعدة في اختيار المضرب؟
+                <a href="#contact" class="underline decoration-white/25 hover:decoration-white/60">كلمنا</a>
+              </div>
+              <a href="#products" class="btn py-2 px-3 rounded-xl text-white/90">كل المنتجات</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-10 sm:mt-12">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold">المنتجات</h2>
+        <p class="mt-2 text-sm sm:text-[15px] text-white/65">فلتر حسب النوع، وابحث بسرعة، واضف للسلة. كل منتج تحته السعر.</p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+        <div class="flex gap-2 overflow-auto pb-1" id="categoryChips" aria-label="فلتر الأقسام">
+          <!-- JS chips -->
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4" id="productsGrid">
+      <!-- JS -->
+    </div>
+
+    <div class="mt-6 glass rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+      <div>
+        <div class="font-extrabold text-lg">مش لاقي اللي عايزه؟</div>
+        <div class="text-sm text-white/65 mt-1">ابعتلنا اسم المنتج/الموديل واحنا نوفره لك.</div>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-2 w-full sm:w-auto">
+        <button class="btn rounded-2xl px-4 py-2.5 w-full sm:w-auto" id="requestProductBtn">طلب منتج معين</button>
+        <a class="btn btn-primary rounded-2xl px-4 py-2.5 w-full sm:w-auto" href="#contact">تواصل الآن</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-10 sm:mt-12">
+    <div class="glass rounded-3xl p-6 sm:p-9 shadow-glow">
+      <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+        <div class="max-w-2xl">
+          <h2 class="text-2xl sm:text-3xl font-extrabold">ليه تختار Padel Egypt؟</h2>
+          <p class="mt-3 text-sm sm:text-[15px] text-white/70 leading-7">
+            تجربة شراء سريعة وواضحة، وصف دقيق للمنتجات، وتواصل مباشر. هدفنا: تخليك تشتري الصح بأقل مجهود.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 w-full lg:w-[520px]">
+          <div class="glass rounded-2xl p-4">
+            <div class="flex items-center gap-3">
+              <div class="h-11 w-11 rounded-2xl flex items-center justify-center" style="background: rgba(0,214,161,.12); border:1px solid rgba(0,214,161,.22);">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M20 7 10 17l-5-5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="font-extrabold">اختيار سريع</div>
+                <div class="text-sm text-white/65">فلترة + بحث + ترتيب</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass rounded-2xl p-4">
+            <div class="flex items-center gap-3">
+              <div class="h-11 w-11 rounded-2xl flex items-center justify-center" style="background: rgba(124,58,237,.12); border:1px solid rgba(124,58,237,.22);">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 22s8-4.6 8-12a5 5 0 0 0-8-3 5 5 0 0 0-8 3c0 7.4 8 12 8 12Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="font-extrabold">ثقة وشفافية</div>
+                <div class="text-sm text-white/65">أسعار واضحة تحت كل منتج</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass rounded-2xl p-4">
+            <div class="flex items-center gap-3">
+              <div class="h-11 w-11 rounded-2xl flex items-center justify-center" style="background: rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.14);">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M3 12h18M7 12v8m10-8v8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M5 12l2-7h10l2 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="font-extrabold">توصيل</div>
+                <div class="text-sm text-white/65">داخل مصر بسرعة</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass rounded-2xl p-4">
+            <div class="flex items-center gap-3">
+              <div class="h-11 w-11 rounded-2xl flex items-center justify-center" style="background: rgba(0,214,161,.10); border:1px solid rgba(0,214,161,.18);">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 8v4l3 2" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="white" stroke-width="2"/>
+                </svg>
+              </div>
+              <div>
+                <div class="font-extrabold">خدمة سريعة</div>
+                <div class="text-sm text-white/65">واتساب وإيميل</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-7 divider"></div>
+
+      <div class="mt-6 grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="glass rounded-3xl p-5">
+          <div class="font-extrabold text-lg">مضارب حسب مستوى اللعب</div>
+          <p class="mt-2 text-sm text-white/70 leading-7">مبتدئ؟ متوسط؟ محترف؟ هنرشح لك اختيارات مناسبة مع وزن وتوازن مريح.</p>
+        </div>
+        <div class="glass rounded-3xl p-5">
+          <div class="font-extrabold text-lg">إكسسوارات كاملة</div>
+          <p class="mt-2 text-sm text-white/70 leading-7">Overgrip، بروتيكتور، كوع/ركبة، كاب، جوارب رياضية، وأكثر.</p>
+        </div>
+        <div class="glass rounded-3xl p-5">
+          <div class="font-extrabold text-lg">طلب بسيط</div>
+          <p class="mt-2 text-sm text-white/70 leading-7">السلة بتجمع لك الطلب، وبضغطة واحدة يطلع إيميل/واتساب بالتفاصيل.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-10 sm:mt-12">
+    <div class="flex items-end justify-between gap-3">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold">آراء العملاء</h2>
+        <p class="mt-2 text-sm text-white/65">نماذج تقييمات (تقدر تعدلها بسهولة)</p>
+      </div>
+      <button id="addReviewBtn" class="btn rounded-2xl px-4 py-2.5 text-white/90">أضف تقييم</button>
+    </div>
+
+    <div class="mt-5 grid grid-cols-1 md:grid-cols-3 gap-4" id="reviewsGrid">
+      <!-- JS -->
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-10 sm:mt-12">
+    <div class="glass rounded-3xl p-6 sm:p-9 shadow-glow">
+      <h2 class="text-2xl sm:text-3xl font-extrabold">الأسئلة الشائعة</h2>
+      <div class="mt-5 grid grid-cols-1 lg:grid-cols-2 gap-3" id="faqList">
+        <!-- JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-10 sm:mt-12 mb-10">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+      <div class="lg:col-span-2 glass rounded-3xl p-6 sm:p-9 shadow-glow">
+        <h2 class="text-2xl sm:text-3xl font-extrabold">تواصل وطلبات الجملة/الاستفسارات</h2>
+        <p class="mt-3 text-sm sm:text-[15px] text-white/70 leading-7">
+          املأ البيانات وابعت، هيطلع لك إيميل جاهز بالإرسالية (Mailto). لو عايز استلام الطلبات بشكل “حقيقي” على إيميلك تلقائيًا بدون ما العميل يفتح برنامج البريد،
+          لازم تربط الفورم بخدمة إرسال (زي Formspree / EmailJS / أو Backend).
+        </p>
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="text-sm text-white/80 font-bold">الاسم</label>
+            <input id="contactName" class="ring-focus mt-2 w-full px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm" placeholder="اسمك"/>
+          </div>
+          <div>
+            <label class="text-sm text-white/80 font-bold">الموبايل</label>
+            <input id="contactPhone" class="ring-focus mt-2 w-full px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm" placeholder="مثال: 01xxxxxxxxx"/>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="text-sm text-white/80 font-bold">الرسالة</label>
+            <textarea id="contactMessage" rows="4" class="ring-focus mt-2 w-full px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm" placeholder="اكتب طلبك أو استفسارك..."></textarea>
+          </div>
+        </div>
+
+        <div class="mt-4 flex flex-col sm:flex-row gap-2">
+          <button id="sendContactEmailBtn" class="btn btn-primary rounded-2xl px-5 py-3">إرسال إيميل</button>
+          <button id="sendContactWhatsBtn" class="btn rounded-2xl px-5 py-3 text-white/90">إرسال واتساب</button>
+        </div>
+
+        <div class="mt-5 glass rounded-2xl p-4">
+          <div class="text-sm text-white/80 font-extrabold">ملاحظة مهمة</div>
+          <div class="text-sm text-white/65 mt-1 leading-7">
+            نسخة الإنتاج “بدون سيرفر” لا تقدر تبعت إيميل تلقائي من غير موافقة المستخدم. هنا هنستخدم Mailto/WhatsApp عشان يبقى شغال فورًا.
+            لو تحب أجهز لك النسخة اللي تبعت للمالك تلقائيًا: لازم API Key لخدمة EmailJS أو Formspree (مجاني/مدفوع).
+          </div>
+        </div>
+      </div>
+
+      <div class="glass rounded-3xl p-6 sm:p-8 shadow-glow">
+        <h3 class="text-xl font-extrabold">بيانات التواصل</h3>
+        <div class="mt-4 grid gap-3 text-sm">
+          <div class="glass rounded-2xl p-4">
+            <div class="text-white/70">الهاتف / واتساب</div>
+            <a class="mt-1 block font-extrabold text-white hover:underline decoration-white/25" href="tel:01008748858">01008748858</a>
+            <button id="copyPhoneBtn" class="mt-3 btn rounded-xl px-3 py-2 text-white/90 w-full">نسخ الرقم</button>
+          </div>
+          <div class="glass rounded-2xl p-4">
+            <div class="text-white/70">الإيميل</div>
+            <a class="mt-1 block font-extrabold text-white hover:underline decoration-white/25" href="mailto:marwanhesham463@gmail.com">marwanhesham463@gmail.com</a>
+            <button id="copyEmailBtn" class="mt-3 btn rounded-xl px-3 py-2 text-white/90 w-full">نسخ الإيميل</button>
+          </div>
+          <div class="glass rounded-2xl p-4">
+            <div class="text-white/70">ساعات العمل</div>
+            <div class="mt-1 font-extrabold text-white">يوميًا 10 ص – 10 م</div>
+          </div>
+        </div>
+
+        <div class="mt-5">
+          <div class="divider mb-4"></div>
+          <div class="text-sm text-white/70">روابط سريعة</div>
+          <div class="mt-3 grid grid-cols-2 gap-2">
+            <a href="#products" class="btn rounded-xl px-3 py-2 text-white/90">المنتجات</a>
+            <a href="#faq" class="btn rounded-xl px-3 py-2 text-white/90">FAQ</a>
+            <button id="openCartBtn2" class="btn btn-primary rounded-xl px-3 py-2">السلة</button>
+            <button id="scrollTopBtn" class="btn rounded-xl px-3 py-2 text-white/90">للأعلى</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-10">
+    <div class="glass rounded-3xl p-6 sm:p-8">
+      <div class="flex flex-col lg:flex-row items-start justify-between gap-6">
+        <div>
+          <div class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-2xl flex items-center justify-center"
+                 style="background: linear-gradient(135deg, rgba(0,214,161,.95), rgba(124,58,237,.85));">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M7 7.5c1.8-1.5 4-2.3 6.4-2 3.8.4 6.7 3.8 6.2 7.6-.4 3.3-3.2 5.9-6.6 5.9-2.7 0-5-1.3-6.2-3.3" stroke="rgba(3,38,28,.9)" stroke-width="2" stroke-linecap="round"/>
+                <path d="M7 7.5l-1.2-2.2M7 7.5L4.8 8.7" stroke="rgba(3,38,28,.9)" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="font-extrabold text-lg">Padel Egypt</div>
+          </div>
+          <p class="mt-3 text-sm text-white/65 leading-7 max-w-xl">
+            موقع متجر لمنتجات البادل. جاهز للإطلاق فورًا بنظام سلة + طلب عبر واتساب/إيميل.
+            لتفعيل الدفع أونلاين وإشعارات شراء تلقائية على إيميلك: هنحتاج ربط بخدمة أو باك-إند.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 w-full lg:w-auto">
+          <a class="btn rounded-2xl px-4 py-3 text-white/90" href="#products">المنتجات</a>
+          <a class="btn rounded-2xl px-4 py-3 text-white/90" href="#contact">تواصل</a>
+          <button class="btn btn-primary rounded-2xl px-4 py-3" id="footerQuickOrder">طلب سريع</button>
+        </div>
+      </div>
+
+      <div class="mt-6 divider"></div>
+
+      <div class="mt-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-sm text-white/60">
+        <div>© <span id="year"></span> Padel Egypt. All rights reserved.</div>
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="inline-flex items-center gap-2">
+            <span class="inline-flex w-2 h-2 rounded-full" style="background: var(--accent);"></span>
+            رقم: <a class="text-white/75 hover:underline decoration-white/25" href="tel:01008748858">01008748858</a>
+          </span>
+          <span class="inline-flex items-center gap-2">
+            <span class="inline-flex w-2 h-2 rounded-full" style="background: rgba(124,58,237,.9);"></span>
+            إيميل: <a class="text-white/75 hover:underline decoration-white/25" href="mailto:marwanhesham463@gmail.com">marwanhesham463@gmail.com</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="drawer" aria-hidden="true">
+    <div class="overlay" id="cartOverlay"></div>
+    <aside class="panel">
+      <div class="h-full flex flex-col">
+        <div class="p-5 sm:p-6">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <div class="text-xl font-extrabold">سلة المشتريات</div>
+              <div class="text-sm text-white/65 mt-1">راجع الطلب ثم أرسله على واتساب أو إيميل.</div>
+            </div>
+            <button id="closeCartBtn" class="btn rounded-xl px-3 py-2 text-white/90" aria-label="إغلاق">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="mt-4 glass rounded-2xl p-3">
+            <div class="flex gap-2 overflow-auto pb-1">
+              <button class="chip active" data-shipping="cairo">شحن القاهرة/الجيزة</button>
+              <button class="chip" data-shipping="delta">الدلتا</button>
+              <button class="chip" data-shipping="alex">إسكندرية</button>
+              <button class="chip" data-shipping="upper">الصعيد</button>
+            </div>
+            <div class="mt-3 text-sm text-white/70 leading-6">
+              تكلفة شحن تقديرية: <span id="shippingFee" class="font-extrabold text-white">60</span> جنيه
+              <span class="text-white/45">(قابلة للتغيير حسب المنطقة والوزن)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-5 sm:px-6 flex-1 overflow-auto">
+          <div id="cartItems" class="grid gap-3 pb-4">
+            <!-- JS -->
+          </div>
+          <div id="cartEmpty" class="hidden glass rounded-3xl p-6 text-center">
+            <div class="mx-auto w-16 h-16 rounded-2xl flex items-center justify-center"
+                 style="background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12);">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" class="opacity-90">
+                <path d="M6 6h15l-1.5 9h-12L6 6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M6 6 5 3H2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="mt-3 font-extrabold text-lg">السلة فاضية</div>
+            <div class="mt-1 text-sm text-white/65">ضيف منتجات من صفحة المنتجات.</div>
+            <button class="mt-4 btn btn-primary rounded-2xl px-5 py-3" id="goShopBtn">تصفح المنتجات</button>
+          </div>
+        </div>
+
+        <div class="p-5 sm:p-6 border-t" style="border-color: rgba(255,255,255,.10);">
+          <div class="glass rounded-3xl p-4">
+            <div class="flex items-center justify-between">
+              <div class="text-sm text-white/70">إجمالي المنتجات</div>
+              <div id="subTotal" class="font-extrabold text-white">0</div>
+            </div>
+            <div class="flex items-center justify-between mt-2">
+              <div class="text-sm text-white/70">الشحن (تقديري)</div>
+              <div id="shipTotal" class="font-extrabold text-white">60</div>
+            </div>
+            <div class="divider my-3"></div>
+            <div class="flex items-center justify-between">
+              <div class="text-sm text-white/70">الإجمالي</div>
+              <div id="grandTotal" class="text-lg font-extrabold text-white">0</div>
+            </div>
+
+            <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button id="checkoutWhatsBtn" class="btn btn-primary rounded-2xl px-4 py-3">
+                إرسال واتساب
+              </button>
+              <button id="checkoutEmailBtn" class="btn rounded-2xl px-4 py-3 text-white/90">
+                إرسال إيميل
+              </button>
+            </div>
+
+            <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button id="clearCartBtn" class="btn rounded-2xl px-4 py-2.5 text-white/85">تفريغ السلة</button>
+              <button id="copyOrderBtn" class="btn rounded-2xl px-4 py-2.5 text-white/85">نسخ تفاصيل الطلب</button>
+            </div>
+
+            <div class="mt-3 text-xs text-white/55 leading-6">
+              عند الإرسال، هيظهر لك رسالة جاهزة فيها المنتجات والأسعار. ده بيضمن إنك (صاحب الموقع) توصلك تفاصيل الطلب فورًا عبر واتساب أو الإيميل.
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Modals -->
+  <div id="modalRoot" class="fixed inset-0 z-[70] hidden">
+    <div class="absolute inset-0 bg-black/55 backdrop-blur-[6px]" id="modalOverlay"></div>
+    <div class="relative h-full w-full flex items-center justify-center p-4">
+      <div id="modalPanel" class="glass w-full max-w-2xl rounded-3xl shadow-glow overflow-hidden border border-white/10">
+        <!-- JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const OWNER_PHONE = "01008748858";
+    const OWNER_EMAIL = "marwanhesham463@gmail.com";
+    const BRAND = "Padel Egypt";
+
+    const money = (n) => `${Number(n).toLocaleString('ar-EG')} جنيه`;
+
+    const PRODUCTS = [
+      // Rackets
+      {id:"r1", name:"مضرب Padel Pro Carbon 3K", category:"مضارب", price: 7490, compareAt: 8290, badge:"الأكثر مبيعًا", featured:true, icon:"racket", desc:"تحكم ممتاز + سبين عالي. مناسب متوسط/محترف."},
+      {id:"r2", name:"مضرب Control Elite (Round)", category:"مضارب", price: 5890, compareAt: 6490, badge:"تحكم", featured:true, icon:"racket", desc:"شكل دائري لثبات أعلى. مناسب للمبتدئ والمتوسط."},
+      {id:"r3", name:"مضرب Power Attack (Diamond)", category:"مضارب", price: 6290, compareAt: 6990, badge:"قوة", featured:false, icon:"racket", desc:"قوة ضربات أعلى. مناسب للهجوم."},
+      {id:"r4", name:"مضرب Junior Light", category:"مضارب", price: 2790, compareAt: 3190, badge:"خفيف", featured:false, icon:"racket", desc:"وزن خفيف للأطفال والناشئين."},
+
+      // Balls
+      {id:"b1", name:"كرات Padel Speed Tube (3 كرات)", category:"كرات", price: 420, compareAt: 480, badge:"سرعة", featured:true, icon:"ball", desc:"ارتداد ثابت وأداء ممتاز للمباريات."},
+      {id:"b2", name:"كرات Training Pack (3 كرات)", category:"كرات", price: 360, compareAt: 420, badge:"تدريب", featured:false, icon:"ball", desc:"مناسبة للتدريب اليومي وسعر اقتصادي."},
+      {id:"b3", name:"كرات Match Pro (3 كرات)", category:"كرات", price: 450, compareAt: 520, badge:"ماتش", featured:false, icon:"ball", desc:"مخصصة للماتشات الرسمية وأرضيات مختلفة."},
+
+      // Bags
+      {id:"g1", name:"شنطة Padel Thermo Bag", category:"شنط", price: 1890, compareAt: 2190, badge:"Thermo", featured:true, icon:"bag", desc:"حماية حرارية للمضارب + مساحة واسعة."},
+      {id:"g2", name:"شنطة Backpack Padel", category:"شنط", price: 1290, compareAt: 1490, badge:"Backpack", featured:false, icon:"bag", desc:"خفيفة وعملية للتدريب والتنقل."},
+      {id:"g3", name:"شنطة Team XL", category:"شنط", price: 2290, compareAt: 2590, badge:"XL", featured:false, icon:"bag", desc:"سعة كبيرة لعدة مضارب وملابس."},
+
+      // Shoes
+      {id:"s1", name:"حذاء Padel Court Grip", category:"جزم", price: 3290, compareAt: 3690, badge:"Grip", featured:true, icon:"shoe", desc:"ثبات عالي ونعل مناسب للملاعب."},
+      {id:"s2", name:"حذاء Lightweight Runner Padel", category:"جزم", price: 2990, compareAt: 3390, badge:"خفيف", featured:false, icon:"shoe", desc:"مريح لجلسات طويلة مع تهوية ممتازة."},
+      {id:"s3", name:"حذاء Stability Pro", category:"جزم", price: 3590, compareAt: 3990, badge:"Stability", featured:false, icon:"shoe", desc:"دعم كاحل وتوازن ممتاز."},
+
+      // Protectors & Grips
+      {id:"p1", name:"بروتيكتور مضرب شفاف", category:"بروتيكتور", price: 150, compareAt: 190, badge:"حماية", featured:true, icon:"shield", desc:"يحمي إطار المضرب من الخدوش."},
+      {id:"p2", name:"بروتيكتور Carbon Edge", category:"بروتيكتور", price: 240, compareAt: 290, badge:"Carbon", featured:false, icon:"shield", desc:"متين ومناسب للاستخدام القوي."},
+      {id:"o1", name:"Overgrip Premium (3 قطع)", category:"إكسسوارات", price: 210, compareAt: 250, badge:"Grip", featured:true, icon:"grip", desc:"يمتص العرق ويوفر قبضة أفضل."},
+      {id:"o2", name:"Wristbands (زوج)", category:"إكسسوارات", price: 180, compareAt: 220, badge:"Comfort", featured:false, icon:"band", desc:"راحة وتعرّق أقل أثناء اللعب."},
+      {id:"o3", name:"Cap Sport UV", category:"إكسسوارات", price: 260, compareAt: 310, badge:"UV", featured:false, icon:"cap", desc:"حماية من الشمس وخامة خفيفة."},
+      {id:"o4", name:"جوارب رياضية مضادة للانزلاق", category:"إكسسوارات", price: 220, compareAt: 260, badge:"Anti-slip", featured:false, icon:"sock", desc:"ثبات أفضل داخل الحذاء."},
+      {id:"o5", name:"كوع/رباط Tennis Elbow Support", category:"إكسسوارات", price: 390, compareAt: 450, badge:"Support", featured:false, icon:"support", desc:"يدعم الذراع ويقلل الإجهاد."},
+    ];
+
+    const REVIEWS_DEFAULT = [
+      {name:"أحمد", stars:5, text:"المضرب ممتاز والخامة قوية. التوصيل كان سريع."},
+      {name:"سارة", stars:5, text:"الشنطة عملية جدًا ومساحتها كبيرة. شكراً Padel Egypt."},
+      {name:"محمود", stars:4, text:"سعر كويس مقابل الجودة، وهكلمكم تاني لكرات الماتش."},
+    ];
+
+    const FAQ = [
+      {q:"إزاي أطلب؟", a:"اختار المنتجات واضغط (أضف للسلة)، وبعدها افتح السلة واضغط (إرسال واتساب) أو (إرسال إيميل). هتوصلنا رسالة فيها تفاصيل الطلب."},
+      {q:"هل الأسعار نهائية؟", a:"الأسعار المعروضة للمنتجات واضحة. الشحن تقديري وبيتحدد حسب المنطقة والوزن."},
+      {q:"هل في استبدال/استرجاع؟", a:"حسب حالة المنتج والتغليف. تواصل معنا خلال 24-48 ساعة من الاستلام."},
+      {q:"هل المتجر يرسل إشعار شراء تلقائي للإيميل؟", a:"الموقع هنا جاهز للإطلاق فورًا باستخدام Mailto/واتساب. للإشعارات التلقائية بدون تدخل العميل، لازم ربط خدمة إرسال (EmailJS/Formspree) أو Backend."},
+    ];
+
+    const ICONS = {
+      racket: `<svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M14.8 4.8c2.1-2.1 5-2.6 6.5-1.1 1.5 1.5 1 4.4-1.1 6.5l-3 3c-2.1 2.1-5 2.6-6.5 1.1-1.5-1.5-1-4.4 1.1-6.5l3-3Z" stroke="rgba(232,238,252,.92)" stroke-width="1.8" />
+        <path d="M12.5 8.5 7 14c-1.2 1.2-1.2 3.2 0 4.4s3.2 1.2 4.4 0l3.2-3.2" stroke="rgba(232,238,252,.92)" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M9.6 16.4 8 18" stroke="rgba(0,214,161,.95)" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>`,
+      ball: `<svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z" stroke="rgba(232,238,252,.92)" stroke-width="1.8"/>
+        <path d="M4.8 8.5c3.8 2.2 10.6 2.2 14.4 0" stroke="rgba(0,214,161,.95)" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M5.3 15.7c3.4-2 10-2 13.4 0" stroke="rgba(124,58,237,.9)" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>`,
+      bag: `<svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M7 8V7a5 5 0 0 1 10 0v1" stroke="rgba(232,238,252,.92)" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M6 8h12l1 12H5L6 8Z" stroke="rgba(232,238,252,.92)" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M9 12h6" stroke="rgba(0,214,161,.95)" stroke-width="2" stroke-linecap="round"/>
+      </svg>`,
+      shoe: `<svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M3 16.5c4.5 0 7-2 9.2-5.7l3.6 2.4c1.7 1.1 3.6 1.8 5.7 1.8V20H3v-3.5Z" stroke="rgba(232,238,252,.92)" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M12.5 11.2 9.7 9.3" stroke="rgba(0,214,161,.95)" stroke-width="2" stroke-linecap="round"/>
+      </svg>`,
+      shield: `<svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M12 3 20 7v6c0 5-3.4 8.4-8 9-4.6-.6-8-4-8-9V7l8-4Z" stroke="rgba(232,238,252,.92)" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M9.2 12.2 11 14l3.8-4" stroke="rgba(0,214,161,.95)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>`,
+      grip: `<svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M14 3 7 10c-2 2-2 5.2 0 7.2s5.2 2 7.2 0l6.8-6.8" stroke="rgba(232,238,252,.92)" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M10 14l4-4" stroke="rgba(0,214,161,.95)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M8.5 15.5l4-4" stroke="rgba(124,58,237,.9)" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+      </svg>`,
+      band: `<svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M7 7h10v10H7V7Z" stroke="rgba(232,238,252,.92)" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M9 7V5h6v2" stroke="rgba(0,214,161,.95)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M9 12h6" stroke="rgba(124,58,237,.9)" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+      </svg>`,
+      cap: `<svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M20 12c-2.6 1.8-6.2 2.8-10 2.8S2.6 13.8 0 12" stroke="rgba(232,238,252,.92)" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M4 12c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="rgba(0,214,161,.95)" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M16.8 14.2 23 16" stroke="rgba(124,58,237,.9)" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+      </svg>`,
+      sock: `<svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M9 3h7v9c0 2.2-1.8 4-4 4H7.5C6.1 16 5 17.1 5 18.5S6.1 21 7.5 21H14" stroke="rgba(232,238,252,.92)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 9h4" stroke="rgba(0,214,161,.95)" stroke-width="2" stroke-linecap="round"/>
+      </svg>`,
+      support: `<svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M7 7a5 5 0 0 1 10 0v3a4 4 0 0 1-4 4h-2a4 4 0 0 1-4-4V7Z" stroke="rgba(232,238,252,.92)" stroke-width="1.8"/>
+        <path d="M8 14v6" stroke="rgba(0,214,161,.95)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M16 14v6" stroke="rgba(124,58,237,.9)" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+      </svg>`
+    };
+
+    const state = {
+      category: "الكل",
+      search: "",
+      sort: "featured",
+      cart: loadCart(),
+      shipping: "cairo",
+      shippingFee: 60,
+      reviews: loadReviews()
+    };
+
+    function loadCart(){
+      try{
+        const raw = localStorage.getItem("padelEgypt_cart");
+        return raw ? JSON.parse(raw) : {};
+      }catch(e){ return {}; }
+    }
+    function saveCart(){
+      localStorage.setItem("padelEgypt_cart", JSON.stringify(state.cart));
+    }
+    function loadReviews(){
+      try{
+        const raw = localStorage.getItem("padelEgypt_reviews");
+        return raw ? JSON.parse(raw) : REVIEWS_DEFAULT;
+      }catch(e){ return REVIEWS_DEFAULT; }
+    }
+    function saveReviews(){
+      localStorage.setItem("padelEgypt_reviews", JSON.stringify(state.reviews));
+    }
+
+    function toast(msg, type="info"){
+      const wrap = document.getElementById("toast");
+      const el = document.createElement("div");
+      el.className = "t";
+      el.innerHTML = `
+        <div class="flex items-start gap-3">
+          <div class="h-9 w-9 rounded-2xl flex items-center justify-center"
+               style="background:${type==="ok" ? "rgba(0,214,161,.14)" : type==="warn" ? "rgba(255,255,255,.10)" : "rgba(124,58,237,.14)"}; border:1px solid rgba(255,255,255,.14);">
+            ${type==="ok" ? `<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 7 10 17l-5-5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>` :
+              type==="warn" ? `<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 9v4m0 4h.01" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M10.3 4.3 2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.3a2 2 0 0 0-3.4 0Z" stroke="white" stroke-width="2"/></svg>` :
+              `<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" stroke="white" stroke-width="2"/><path d="M12 16v-4m0-4h.01" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>`}
+          </div>
+          <div class="flex-1">
+            <div class="text-sm text-white/90 leading-6">${msg}</div>
+          </div>
+          <button class="btn rounded-xl px-2 py-2 text-white/85" aria-label="إغلاق">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      `;
+      const closeBtn = el.querySelector("button");
+      closeBtn.onclick = () => el.remove();
+      wrap.appendChild(el);
+      setTimeout(()=>{ el.remove(); }, 4200);
+    }
+
+    function categories(){
+      const set = new Set(PRODUCTS.map(p => p.category));
+      return ["الكل", ...Array.from(set)];
+    }
+
+    function applyFilters(list){
+      let out = [...list];
+      const q = state.search.trim().toLowerCase();
+
+      if(state.category !== "الكل"){
+        out = out.filter(p => p.category === state.category);
+      }
+      if(q){
+        out = out.filter(p => (p.name + " " + p.desc + " " + p.category).toLowerCase().includes(q));
+      }
+
+      switch(state.sort){
+        case "price-asc":
+          out.sort((a,b)=>a.price-b.price); break;
+        case "price-desc":
+          out.sort((a,b)=>b.price-a.price); break;
+        case "name-asc":
+          out.sort((a,b)=>a.name.localeCompare(b.name, 'ar')); break;
+        case "featured":
+        default:
+          out.sort((a,b)=>(b.featured===true)-(a.featured===true) || a.category.localeCompare(b.category,'ar'));
+      }
+      return out;
+    }
+
+    function cartCount(){
+      return Object.values(state.cart).reduce((sum, it)=>sum+it.qty, 0);
+    }
+    function cartSubtotal(){
+      return Object.values(state.cart).reduce((sum, it)=>sum+(it.price*it.qty), 0);
+    }
+
+    function setShipping(type){
+      state.shipping = type;
+      const map = {cairo:60, delta:75, alex:80, upper:95};
+      state.shippingFee = map[type] ?? 60;
+      document.getElementById("shippingFee").textContent = state.shippingFee;
+      renderCartTotals();
+      document.querySelectorAll('[data-shipping]').forEach(btn=>{
+        btn.classList.toggle('active', btn.dataset.shipping === type);
+      });
+    }
+
+    function addToCart(productId, qty=1){
+      const p = PRODUCTS.find(x=>x.id===productId);
+      if(!p) return;
+      if(!state.cart[productId]){
+        state.cart[productId] = {id:p.id, name:p.name, price:p.price, category:p.category, qty:0};
+      }
+      state.cart[productId].qty += qty;
+      if(state.cart[productId].qty < 1) state.cart[productId].qty = 1;
+      saveCart();
+      renderCartBadge();
+      toast(`تمت إضافة <b>${p.name}</b> للسلة.`, "ok");
+    }
+
+    function removeFromCart(productId){
+      if(state.cart[productId]){
+        delete state.cart[productId];
+        saveCart();
+        renderCart();
+        renderCartBadge();
+        toast("تم حذف المنتج من السلة.", "warn");
+      }
+    }
+
+    function updateQty(productId, qty){
+      if(!state.cart[productId]) return;
+      const n = Math.max(1, Math.min(99, Number(qty)||1));
+      state.cart[productId].qty = n;
+      saveCart();
+      renderCart();
+      renderCartBadge();
+    }
+
+    function clearCart(){
+      state.cart = {};
+      saveCart();
+      renderCart();
+      renderCartBadge();
+      toast("تم تفريغ السلة.", "warn");
+    }
+
+    function renderCartBadge(){
+      document.getElementById("cartCount").textContent = cartCount();
+    }
+
+    function renderCategoryChips(){
+      const wrap = document.getElementById("categoryChips");
+      wrap.innerHTML = "";
+      categories().forEach(cat=>{
+        const b = document.createElement("button");
+        b.className = "chip" + (cat===state.category ? " active" : "");
+        b.textContent = cat;
+        b.onclick = ()=>{
+          state.category = cat;
+          document.querySelectorAll("#categoryChips .chip").forEach(x=>x.classList.remove("active"));
+          b.classList.add("active");
+          renderProducts();
+        };
+        wrap.appendChild(b);
+      });
+    }
+
+    function productCard(p){
+      const compare = p.compareAt && p.compareAt > p.price ? `
+        <div class="text-sm text-white/60"><span class="strike">${money(p.compareAt)}</span></div>` : "";
+      return `
+        <div class="product-card">
+          <div class="badge">${p.badge || p.category}</div>
+          <div class="img-wrap">
+            <div class="img-icon">${ICONS[p.icon] || ICONS.racket}</div>
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <div class="font-extrabold text-[16px] leading-6">${p.name}</div>
+                <div class="text-xs text-white/60 mt-1">${p.category}</div>
+              </div>
+              <button class="btn rounded-xl px-3 py-2 text-white/90" onclick="openProduct('${p.id}')">تفاصيل</button>
+            </div>
+
+            <div class="text-sm text-white/70 leading-6">${p.desc}</div>
+
+            <div class="mt-1 flex items-end justify-between gap-3">
+              <div>
+                <div class="price text-lg">${money(p.price)}</div>
+                ${compare}
+              </div>
+              <button class="btn btn-primary rounded-2xl px-4 py-2.5" onclick="addToCart('${p.id}', 1)">
+                أضف للسلة
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderProducts(){
+      const grid = document.getElementById("productsGrid");
+      const filtered = applyFilters(PRODUCTS);
+      grid.innerHTML = filtered.map(productCard).join("");
+
+      if(filtered.length === 0){
+        grid.innerHTML = `
+          <div class="col-span-full glass rounded-3xl p-7 text-center">
+            <div class="text-xl font-extrabold">لا توجد نتائج</div>
+            <div class="mt-2 text-sm text-white/65">جرّب تغيير الفلتر أو كلمة البحث.</div>
+            <button class="mt-4 btn btn-primary rounded-2xl px-5 py-3" onclick="resetFilters()">إعادة ضبط</button>
+          </div>
+        `;
+      }
+    }
+
+    function renderFeatured(){
+      const wrap = document.getElementById("featuredWrap");
+      const list = PRODUCTS.filter(p=>p.featured);
+      const shuffled = [...list].sort(()=>Math.random()-0.5).slice(0,3);
+
+      wrap.innerHTML = shuffled.map(p=>`
+        <div class="glass rounded-3xl p-4 flex items-center gap-4">
+          <div class="h-14 w-14 rounded-3xl flex items-center justify-center"
+               style="background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12);">
+            <div style="transform: scale(.75)">${ICONS[p.icon] || ICONS.racket}</div>
+          </div>
+          <div class="flex-1">
+            <div class="font-extrabold">${p.name}</div>
+            <div class="text-sm text-white/65 mt-0.5">${money(p.price)}</div>
+          </div>
+          <button class="btn btn-primary rounded-2xl px-4 py-2.5" onclick="addToCart('${p.id}', 1)">أضف</button>
+        </div>
+      `).join("");
+    }
+
+    function renderCart(){
+      const itemsWrap = document.getElementById("cartItems");
+      const empty = document.getElementById("cartEmpty");
+      const items = Object.values(state.cart);
+
+      if(items.length === 0){
+        itemsWrap.innerHTML = "";
+        empty.classList.remove("hidden");
+        renderCartTotals();
+        return;
+      }
+      empty.classList.add("hidden");
+
+      itemsWrap.innerHTML = items.map(it=>{
+        const p = PRODUCTS.find(x=>x.id===it.id);
+        return `
+          <div class="glass rounded-3xl p-4">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <div class="h-12 w-12 rounded-2xl flex items-center justify-center"
+                     style="background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12);">
+                  <div style="transform: scale(.68)">${ICONS[p?.icon] || ICONS.racket}</div>
+                </div>
+                <div>
+                  <div class="font-extrabold">${it.name}</div>
+                  <div class="text-xs text-white/60 mt-1">${it.category} • ${money(it.price)}</div>
+                </div>
+              </div>
+
+              <button class="btn rounded-xl px-3 py-2 text-white/85" onclick="removeFromCart('${it.id}')" aria-label="حذف">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M3 6h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M8 6V4h8v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M7 6l1 16h8l1-16" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="mt-3 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-2">
+                <button class="btn rounded-xl px-3 py-2 text-white/90" onclick="updateQty('${it.id}', ${it.qty-1})">-</button>
+                <input value="${it.qty}" inputmode="numeric" class="ring-focus w-16 text-center px-3 py-2 rounded-xl bg-white/5 border border-white/10 text-white"
+                       oninput="updateQty('${it.id}', this.value)"/>
+                <button class="btn rounded-xl px-3 py-2 text-white/90" onclick="updateQty('${it.id}', ${it.qty+1})">+</button>
+              </div>
+              <div class="text-white font-extrabold">${money(it.price * it.qty)}</div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      renderCartTotals();
+    }
+
+    function renderCartTotals(){
+      const sub = cartSubtotal();
+      document.getElementById("subTotal").textContent = money(sub);
+      document.getElementById("shipTotal").textContent = money(state.shippingFee);
+      document.getElementById("grandTotal").textContent = money(sub + (sub>0 ? state.shippingFee : 0));
+    }
+
+    function openCart(){
+      const d = document.getElementById("cartDrawer");
+      d.classList.add("open");
+      d.setAttribute("aria-hidden","false");
+      document.body.style.overflow = "hidden";
+      renderCart();
+      setShipping(state.shipping);
+    }
+    function closeCart(){
+      const d = document.getElementById("cartDrawer");
+      d.classList.remove("open");
+      d.setAttribute("aria-hidden","true");
+      document.body.style.overflow = "";
+    }
+
+    function resetFilters(){
+      state.category = "الكل";
+      state.search = "";
+      state.sort = "featured";
+      const s1 = document.getElementById("searchInput");
+      const s2 = document.getElementById("searchInputMobile");
+      if(s1) s1.value = "";
+      if(s2) s2.value = "";
+      document.getElementById("sortSelect").value = "featured";
+      document.getElementById("sortSelectMobile").value = "featured";
+      renderCategoryChips();
+      renderProducts();
+      toast("تمت إعادة ضبط الفلاتر.", "ok");
+    }
+
+    function orderText(){
+      const items = Object.values(state.cart);
+      const sub = cartSubtotal();
+      const ship = sub>0 ? state.shippingFee : 0;
+      const grand = sub + ship;
+
+      const lines = [];
+      lines.push(`${BRAND} - طلب جديد`);
+      lines.push(`----------------------`);
+      lines.push(`العميل: (اكتب الاسم/العنوان عند الإرسال)`);
+      lines.push(`المنطقة/الشحن: ${shippingLabel(state.shipping)} (تقديري ${money(state.shippingFee)})`);
+      lines.push(`----------------------`);
+      items.forEach((it, idx)=>{
+        lines.push(`${idx+1}) ${it.name}`);
+        lines.push(`   الكمية: ${it.qty} | سعر الوحدة: ${money(it.price)} | الإجمالي: ${money(it.price*it.qty)}`);
+      });
+      lines.push(`----------------------`);
+      lines.push(`إجمالي المنتجات: ${money(sub)}`);
+      lines.push(`الشحن (تقديري): ${money(ship)}`);
+      lines.push(`الإجمالي: ${money(grand)}`);
+      lines.push(`----------------------`);
+      lines.push(`رقم المتجر: ${OWNER_PHONE}`);
+      lines.push(`إيميل المتجر: ${OWNER_EMAIL}`);
+      return lines.join("\n");
+    }
+
+    function shippingLabel(type){
+      return ({cairo:"القاهرة/الجيزة", delta:"الدلتا", alex:"إسكندرية", upper:"الصعيد"})[type] || "القاهرة/الجيزة";
+    }
+
+    function checkoutWhats(){
+      const items = Object.values(state.cart);
+      if(items.length === 0){
+        toast("السلة فاضية. أضف منتجات الأول.", "warn");
+        return;
+      }
+      const msg = encodeURIComponent(orderText() + "\n\n" + "بيانات العميل:\nالاسم:\nالموبايل:\nالعنوان:\nطريقة الدفع (عند الاستلام/تحويل):");
+      // wa.me needs international format; for Egypt: 20 + number without leading 0
+      const intl = "20" + OWNER_PHONE.replace(/^0+/, "");
+      const url = `https://wa.me/${intl}?text=${msg}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    function checkoutEmail(){
+      const items = Object.values(state.cart);
+      if(items.length === 0){
+        toast("السلة فاضية. أضف منتجات الأول.", "warn");
+        return;
+      }
+      const subject = encodeURIComponent(`${BRAND} | طلب شراء جديد`);
+      const body = encodeURIComponent(orderText() + "\n\n" + "بيانات العميل:\nالاسم:\nالموبايل:\nالعنوان:\nملاحظات:");
+      window.location.href = `mailto:${OWNER_EMAIL}?subject=${subject}&body=${body}`;
+    }
+
+    function copyOrder(){
+      const items = Object.values(state.cart);
+      if(items.length === 0){
+        toast("السلة فاضية.", "warn");
+        return;
+      }
+      navigator.clipboard.writeText(orderText()).then(()=>{
+        toast("تم نسخ تفاصيل الطلب.", "ok");
+      }).catch(()=>{
+        toast("تعذر النسخ. انسخ يدويًا من رسالة الإيميل/الواتساب.", "warn");
+      });
+    }
+
+    function openModal(html){
+      const root = document.getElementById("modalRoot");
+      document.getElementById("modalPanel").innerHTML = html;
+      root.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+    function closeModal(){
+      const root = document.getElementById("modalRoot");
+      root.classList.add("hidden");
+      document.getElementById("modalPanel").innerHTML = "";
+      document.body.style.overflow = "";
+    }
+
+    function openProduct(id){
+      const p = PRODUCTS.find(x=>x.id===id);
+      if(!p) return;
+      const compare = p.compareAt && p.compareAt > p.price ? `<span class="strike text-white/60">${money(p.compareAt)}</span>` : "";
+      openModal(`
+        <div class="p-5 sm:p-6">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex items-start gap-4">
+              <div class="h-14 w-14 rounded-3xl flex items-center justify-center"
+                   style="background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12);">
+                <div style="transform: scale(.8)">${ICONS[p.icon] || ICONS.racket}</div>
+              </div>
+              <div>
+                <div class="text-xl font-extrabold">${p.name}</div>
+                <div class="text-sm text-white/65 mt-1">${p.category} • ${p.badge || ""}</div>
+              </div>
+            </div>
+            <button class="btn rounded-xl px-3 py-2 text-white/90" onclick="closeModal()" aria-label="إغلاق">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="mt-4 glass rounded-3xl p-4">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <div class="text-sm text-white/65">السعر</div>
+                <div class="text-2xl font-extrabold">${money(p.price)}</div>
+                <div class="text-sm mt-1">${compare}</div>
+              </div>
+              <div class="chip active">${p.category}</div>
+            </div>
+            <div class="divider my-4"></div>
+            <div class="text-sm text-white/75 leading-7">
+              ${p.desc}
+              <div class="mt-2 text-white/60">
+                <ul class="list-disc pr-5 leading-7">
+                  <li>ضمان فحص المنتج قبل التسليم (حسب المتاح).</li>
+                  <li>إمكانية طلب كميات للجيم/الأكاديمية.</li>
+                  <li>مقاسات الأحذية متاحة حسب المخزون.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 flex flex-col sm:flex-row gap-2">
+            <button class="btn btn-primary rounded-2xl px-5 py-3" onclick="addToCart('${p.id}',1); closeModal();">أضف للسلة</button>
+            <button class="btn rounded-2xl px-5 py-3 text-white/90" onclick="addToCart('${p.id}',1); closeModal(); openCart();">أضف وافتح السلة</button>
+          </div>
+        </div>
+      `);
+    }
+
+    function renderReviews(){
+      const grid = document.getElementById("reviewsGrid");
+      const list = state.reviews.slice(0, 9);
+      grid.innerHTML = list.map(r=>{
+        const stars = "★★★★★".slice(0, r.stars) + "☆☆☆☆☆".slice(0, 5-r.stars);
+        return `
+          <div class="glass rounded-3xl p-5 shadow-soft">
+            <div class="flex items-center justify-between">
+              <div class="font-extrabold">${escapeHtml(r.name)}</div>
+              <div class="text-sm" style="color: rgba(255,255,255,.75)">${stars}</div>
+            </div>
+            <div class="mt-3 text-sm text-white/70 leading-7">${escapeHtml(r.text)}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderFAQ(){
+      const wrap = document.getElementById("faqList");
+      wrap.innerHTML = FAQ.map((f, idx)=>`
+        <details class="glass rounded-2xl p-4 group">
+          <summary class="cursor-pointer select-none flex items-center justify-between gap-3">
+            <span class="font-extrabold text-white/90">${escapeHtml(f.q)}</span>
+            <span class="btn rounded-xl px-3 py-2 text-white/85 group-open:rotate-180 transition-transform">⌄</span>
+          </summary>
+          <div class="mt-3 text-sm text-white/70 leading-7">${escapeHtml(f.a)}</div>
+        </details>
+      `).join("");
+    }
+
+    function escapeHtml(s){
+      return String(s).replace(/[&<>"']/g, (m)=>({
+        "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+      }[m]));
+    }
+
+    function openAddReview(){
+      openModal(`
+        <div class="p-5 sm:p-6">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <div class="text-xl font-extrabold">إضافة تقييم</div>
+              <div class="text-sm text-white/65 mt-1">هيظهر التقييم عندك على نفس الجهاز (LocalStorage).</div>
+            </div>
+            <button class="btn rounded-xl px-3 py-2 text-white/90" onclick="closeModal()" aria-label="إغلاق">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="text-sm text-white/80 font-bold">الاسم</label>
+              <input id="reviewName" class="ring-focus mt-2 w-full px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm" placeholder="مثال: كريم"/>
+            </div>
+            <div>
+              <label class="text-sm text-white/80 font-bold">التقييم</label>
+              <select id="reviewStars" class="ring-focus mt-2 w-full px-3 py-3 rounded-2xl bg-white/5 border border-white/10 text-white text-sm">
+                <option class="bg-[#0b1220]" value="5">★★★★★ (5)</option>
+                <option class="bg-[#0b1220]" value="4">★★★★☆ (4)</option>
+                <option class="bg-[#0b1220]" value="3">★★★☆☆ (3)</option>
+                <option class="bg-[#0b1220]" value="2">★★☆☆☆ (2)</option>
+                <option class="bg-[#0b1220]" value="1">★☆☆☆☆ (1)</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="text-sm text-white/80 font-bold">التعليق</label>
+              <textarea id="reviewText" rows="4" class="ring-focus mt-2 w-full px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm" placeholder="اكتب تجربتك..."></textarea>
+            </div>
+          </div>
+
+          <div class="mt-4 flex gap-2">
+            <button class="btn btn-primary rounded-2xl px-5 py-3" onclick="submitReview()">حفظ التقييم</button>
+            <button class="btn rounded-2xl px-5 py-3 text-white/90" onclick="closeModal()">إلغاء</button>
+          </div>
+        </div>
+      `);
+    }
+
+    function submitReview(){
+      const name = (document.getElementById("reviewName").value || "").trim();
+      const stars = Number(document.getElementById("reviewStars").value || 5);
+      const text = (document.getElementById("reviewText").value || "").trim();
+      if(!name || !text){
+        toast("اكتب الاسم والتعليق.", "warn");
+        return;
+      }
+      state.reviews.unshift({name, stars: Math.min(5, Math.max(1, stars)), text});
+      saveReviews();
+      renderReviews();
+      closeModal();
+      toast("تم إضافة التقييم.", "ok");
+    }
+
+    function openRequestProduct(){
+      openModal(`
+        <div class="p-5 sm:p-6">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <div class="text-xl font-extrabold">طلب منتج غير موجود</div>
+              <div class="text-sm text-white/65 mt-1">ابعتلنا تفاصيل المنتج وهنرد عليك.</div>
+            </div>
+            <button class="btn rounded-xl px-3 py-2 text-white/90" onclick="closeModal()" aria-label="إغلاق">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="mt-4 grid grid-cols-1 gap-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="text-sm text-white/80 font-bold">اسمك</label>
+                <input id="rqName" class="ring-focus mt-2 w-full px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm" placeholder="الاسم"/>
+              </div>
+              <div>
+                <label class="text-sm text-white/80 font-bold">موبايل</label>
+                <input id="rqPhone" class="ring-focus mt-2 w-full px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm" placeholder="01xxxxxxxxx"/>
+              </div>
+            </div>
+
+            <div>
+              <label class="text-sm text-white/80 font-bold">المنتج المطلوب</label>
+              <input id="rqProduct" class="ring-focus mt-2 w-full px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm" placeholder="مثال: Bullpadel Hack 03 / أو شنطة Thermo..."/>
+            </div>
+
+            <div>
+              <label class="text-sm text-white/80 font-bold">تفاصيل إضافية</label>
+              <textarea id="rqNotes" rows="4" class="ring-focus mt-2 w-full px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-white placeholder:text-white/45 text-sm" placeholder="مقاس الحذاء/اللون/الميزانية..."></textarea>
+            </div>
+          </div>
+
+          <div class="mt-4 flex flex-col sm:flex-row gap-2">
+            <button class="btn btn-primary rounded-2xl px-5 py-3" onclick="sendRequestEmail()">إرسال إيميل</button>
+            <button class="btn rounded-2xl px-5 py-3 text-white/90" onclick="sendRequestWhats()">إرسال واتساب</button>
+          </div>
+        </div>
+      `);
+    }
+
+    function sendRequestEmail(){
+      const name = (document.getElementById("rqName").value || "").trim();
+      const phone = (document.getElementById("rqPhone").value || "").trim();
+      const product = (document.getElementById("rqProduct").value || "").trim();
+      const notes = (document.getElementById("rqNotes").value || "").trim();
+      if(!product){
+        toast("اكتب اسم المنتج المطلوب.", "warn");
+        return;
+      }
+      const subject = encodeURIComponent(`${BRAND} | طلب منتج غير موجود`);
+      const body = encodeURIComponent(
+        `طلب منتج غير موجود\n\nالاسم: ${name}\nالموبايل: ${phone}\nالمنتج: ${product}\nتفاصيل: ${notes}\n\nالمرسل إلى: ${OWNER_EMAIL}`
+      );
+      window.location.href = `mailto:${OWNER_EMAIL}?subject=${subject}&body=${body}`;
+      toast("تم تجهيز الإيميل.", "ok");
+    }
+
+    function sendRequestWhats(){
+      const name = (document.getElementById("rqName").value || "").trim();
+      const phone = (document.getElementById("rqPhone").value || "").trim();
+      const product = (document.getElementById("rqProduct").value || "").trim();
+      const notes = (document.getElementById("rqNotes").value || "").trim();
+      if(!product){
+        toast("اكتب اسم المنتج المطلوب.", "warn");
+        return;
+      }
+      const msg = encodeURIComponent(
+        `${BRAND} - طلب منتج غير موجود\n\nالاسم: ${name}\nالموبايل: ${phone}\nالمنتج: ${product}\nتفاصيل: ${notes}`
+      );
+      const intl = "20" + OWNER_PHONE.replace(/^0+/, "");
+      window.open(`https://wa.me/${intl}?text=${msg}`, "_blank", "noopener,noreferrer");
+      toast("تم فتح واتساب برسالة جاهزة.", "ok");
+    }
+
+    function sendContactEmail(){
+      const name = (document.getElementById("contactName").value || "").trim();
+      const phone = (document.getElementById("contactPhone").value || "").trim();
+      const msg = (document.getElementById("contactMessage").value || "").trim();
+      if(!msg){
+        toast("اكتب الرسالة.", "warn");
+        return;
+      }
+      const subject = encodeURIComponent(`${BRAND} | رسالة تواصل`);
+      const body = encodeURIComponent(`رسالة تواصل\n\nالاسم: ${name}\nالموبايل: ${phone}\n\nالرسالة:\n${msg}\n\nإلى: ${OWNER_EMAIL}`);
+      window.location.href = `mailto:${OWNER_EMAIL}?subject=${subject}&body=${body}`;
+      toast("تم تجهيز الإيميل.", "ok");
+    }
+
+    function sendContactWhats(){
+      const name = (document.getElementById("contactName").value || "").trim();
+      const phone = (document.getElementById("contactPhone").value || "").trim();
+      const msg = (document.getElementById("contactMessage").value || "").trim();
+      if(!msg){
+        toast("اكتب الرسالة.", "warn");
+        return;
+      }
+      const text = encodeURIComponent(`${BRAND} - رسالة تواصل\n\nالاسم: ${name}\nالموبايل: ${phone}\n\n${msg}`);
+      const intl = "20" + OWNER_PHONE.replace(/^0+/, "");
+      window.open(`https://wa.me/${intl}?text=${text}`, "_blank", "noopener,noreferrer");
+      toast("تم فتح واتساب برسالة جاهزة.", "ok");
+    }
+
+    function wireUI(){
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Menu
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      mobileMenuBtn.addEventListener("click", ()=>{
+        mobileMenu.classList.toggle("hidden");
+      });
+      document.querySelectorAll("[data-close-mobile]").forEach(a=>{
+        a.addEventListener("click", ()=> mobileMenu.classList.add("hidden"));
+      });
+      document.getElementById("mobileOpenSearch").addEventListener("click", ()=>{
+        document.getElementById("mobileSearchPanel").classList.toggle("hidden");
+      });
+
+      // Search/sort
+      const searchInput = document.getElementById("searchInput");
+      const searchInputMobile = document.getElementById("searchInputMobile");
+      const sortSelect = document.getElementById("sortSelect");
+      const sortSelectMobile = document.getElementById("sortSelectMobile");
+
+      const onSearch = (val)=>{ state.search = val || ""; renderProducts(); };
+      const onSort = (val)=>{ state.sort = val || "featured"; renderProducts(); };
+
+      searchInput.addEventListener("input", (e)=>{ onSearch(e.target.value); if(searchInputMobile) searchInputMobile.value = e.target.value; });
+      searchInputMobile.addEventListener("input", (e)=>{ onSearch(e.target.value); if(searchInput) searchInput.value = e.target.value; });
+
+      sortSelect.addEventListener("change", (e)=>{ onSort(e.target.value); if(sortSelectMobile) sortSelectMobile.value = e.target.value; });
+      sortSelectMobile.addEventListener("change", (e)=>{ onSort(e.target.value); if(sortSelect) sortSelect.value = e.target.value; });
+
+      // Featured shuffle
+      document.getElementById("shuffleFeatured").addEventListener("click", ()=>{
+        renderFeatured();
+        toast("تم تحديث العروض المختارة.", "ok");
+      });
+
+      // Cart open/close
+      document.getElementById("openCartBtn").addEventListener("click", openCart);
+      document.getElementById("openCartBtn2").addEventListener("click", openCart);
+      document.getElementById("closeCartBtn").addEventListener("click", closeCart);
+      document.getElementById("cartOverlay").addEventListener("click", closeCart);
+
+      // Drawer buttons
+      document.getElementById("checkoutWhatsBtn").addEventListener("click", checkoutWhats);
+      document.getElementById("checkoutEmailBtn").addEventListener("click", checkoutEmail);
+      document.getElementById("copyOrderBtn").addEventListener("click", copyOrder);
+      document.getElementById("clearCartBtn").addEventListener("click", clearCart);
+      document.getElementById("goShopBtn").addEventListener("click", ()=>{ closeCart(); document.getElementById("products").scrollIntoView({behavior:"smooth"}); });
+
+      // Shipping chips
+      document.querySelectorAll("[data-shipping]").forEach(btn=>{
+        btn.addEventListener("click", ()=> setShipping(btn.dataset.shipping));
+      });
+
+      // Modals
+      document.getElementById("modalOverlay").addEventListener("click", closeModal);
+      window.addEventListener("keydown", (e)=>{
+        if(e.key === "Escape"){
+          closeModal();
+          closeCart();
+        }
+      });
+
+      // Quick order buttons
+      const quick = ()=>{
+        if(cartCount()===0){
+          toast("ضيف منتجات للسلة الأول، أو ابعت طلبك من صفحة التواصل.", "warn");
+          document.getElementById("products").scrollIntoView({behavior:"smooth"});
+          return;
+        }
+        openCart();
+      };
+      document.getElementById("quickOrderBtn").addEventListener("click", quick);
+      document.getElementById("footerQuickOrder").addEventListener("click", quick);
+
+      // Contact actions
+      document.getElementById("sendContactEmailBtn").addEventListener("click", sendContactEmail);
+      document.getElementById("sendContactWhatsBtn").addEventListener("click", sendContactWhats);
+
+      // Copy contact
+      document.getElementById("copyPhoneBtn").addEventListener("click", ()=>{
+        navigator.clipboard.writeText(OWNER_PHONE).then(()=>toast("تم نسخ الرقم.", "ok")).catch(()=>toast("تعذر النسخ.", "warn"));
+      });
+      document.getElementById("copyEmailBtn").addEventListener("click", ()=>{
+        navigator.clipboard.writeText(OWNER_EMAIL).then(()=>toast("تم نسخ الإيميل.", "ok")).catch(()=>toast("تعذر النسخ.", "warn"));
+      });
+
+      // Scroll top
+      document.getElementById("scrollTopBtn").addEventListener("click", ()=> window.scrollTo({top:0, behavior:"smooth"}));
+
+      // Reviews
+      document.getElementById("addReviewBtn").addEventListener("click", openAddReview);
+
+      // Request product
+      document.getElementById("requestProductBtn").addEventListener("click", openRequestProduct);
+
+      // Expose for inline handlers
+      window.addToCart = addToCart;
+      window.openProduct = openProduct;
+      window.closeModal = closeModal;
+      window.updateQty = updateQty;
+      window.removeFromCart = removeFromCart;
+      window.resetFilters = resetFilters;
+      window.submitReview = submitReview;
+      window.sendRequestEmail = sendRequestEmail;
+      window.sendRequestWhats = sendRequestWhats;
+      window.openCart = openCart;
+    }
+
+    // Init
+    renderCategoryChips();
+    renderProducts();
+    renderFeatured();
+    renderCartBadge();
+    renderReviews();
+    renderFAQ();
+    wireUI();
+    setShipping(state.shipping);
+  </script>
+</body>
+</html>
